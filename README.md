@@ -21,3 +21,8 @@ https://app.firepan.com/audits/repo-114?scan=scan_3cdfc35e8869_1795700142
 
 A regulated property-share token lets an administrator approve wallets, freeze a holder's tokens until a date, and create or destroy tokens. A separate settlement contract lets a trusted operator move cash and shares between a buyer and a seller in one step, recording each trade so it cannot happen twice. A fee setting exists but is never charged.
 
+
+### 3. ERC-721 Asset Identity (NovaAssetNFT)
+- **Contract Address:** `0x24d70d09bf25F090b4029E879eA847674768D085` (Base Mainnet)
+- **Mint Proof Tx:** `0x0f9318208ffdedc50862388c96862774fc825071e3de37ba024ca7e4ead57e96`
+- **Purpose:** Unique asset identity (e.g., property deed / SPV legal document hash). Complements ERC-20 divisible shares.
