@@ -12,7 +12,8 @@ This repository contains the full stack for the Nova Global Keys institutional R
 ## Live Proof
 - **Atomic Settlement Tx:** [0x7017224fb1fcfe285844aed13dcfe0dc50d7226f3303df2f268fa77700143ede](https://basescan.org/tx/0x7017224fb1fcfe285844aed13dcfe0dc50d7226f3303df2f268fa77700143ede)
 - **Settlement Contract:** [0xB850729c96e7eC7e38bf188a6392F44602C96e4F](https://basescan.org/address/0xB850729c96e7eC7e38bf188a6392F44602C96e4F)
-- ​1. Whitelist update (0xa11dea0e70bed4c4a1b65aebe6191e1c2d7f4a2ebba16ef157d37d6b2866a107, Block 61330175): Calls Whitelist directly on the NVP-1 contract (0x11b229E0F4a0DAee8B8Bf20BdED941b7ba4E8C4c) from 0xA4eE963F...D3837af25.
+- ​1. Whitelist update
+https://basescan.org/tx/0xa11dea0e70bed4c4a1b65aebe6191e1c2d7f4a2ebba16ef157d37d6b2866a107 (0xa11dea0e70bed4c4a1b65aebe6191e1c2d7f4a2ebba16ef157d37d6b2866a107, Block 61330175): Calls Whitelist directly on the NVP-1 contract (0x11b229E0F4a0DAee8B8Bf20BdED941b7ba4E8C4c) from 0xA4eE963F...D3837af25.
 ​2. Atomic DvP settlement (0x7017224fb1fcfe285844aed13dcfe0dc50d7226f3303df2f268fa77700143ede, Block 61808944): Executes Settle Dv P on 0xB850729c96e7eC7e38bf188a6392F44602C96e4F, swapping 5,000 DKHYR and 1 NVP-1 between 0xA4eE963F...D3837af25 and 0x66e9a79a...f6E4c6767 in a single atomic receipt (Logs (3)).
 ​Because compliance is checked at execution rather than trusted from an earlier off-chain state, any whitelist revocation or freeze before settlement causes the atomic call to revert cleanly—preventing one-sided exposure.
 
