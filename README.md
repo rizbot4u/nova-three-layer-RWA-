@@ -26,3 +26,18 @@ A regulated property-share token lets an administrator approve wallets, freeze a
 - **Contract Address:** `0x24d70d09bf25F090b4029E879eA847674768D085` (Base Mainnet)
 - **Mint Proof Tx:** `0x0f9318208ffdedc50862388c96862774fc825071e3de37ba024ca7e4ead57e96`
 - **Purpose:** Unique asset identity (e.g., property deed / SPV legal document hash). Complements ERC-20 divisible shares.
+
+## 4. ERC-721 Asset Identity (NovaAssetNFT)
+- **Contract Address:** `0x24d70d09bf25F090b4029E879eA847674768D085` (Verified on BaseScan)
+- **Mint Proof Tx (Token ID 3):** `0xfe6d09007e517bdaf118c295c1f59f577083ebf76d357ccbca4e007a5a52ca83`
+- **IPFS Metadata:** `ipfs://QmQu9sH78kbwAsDMFYXi49nub7dTM7SkudovgGs5zBG7wC`
+- **Purpose:** Unique asset identity (e.g., property deed / SPV legal document hash). Complements ERC-20 divisible shares.
+
+## 5. Source Code Verification
+The `NovaAssetNFT` contract is fully verified on BaseScan. View the exact Solidity source code, ABI, and constructor arguments directly on the block explorer:
+- [View Verified Contract on BaseScan](https://basescan.org/address/0x24d70d09bf25F090b4029E879eA847674768D085#code)
+
+### Final Verified Asset (Token ID 4)
+- **Token ID:** 4
+- **Metadata IPFS:** `ipfs://QmUo2WeWuT4BsXuQeXofRm2RymDLyr4wPC2orAbE1yMyU7`
+- **Status:** Includes full image URL, SPV Reference, and external BaseScan link.

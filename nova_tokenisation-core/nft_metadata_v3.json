@@ -1,0 +1,13 @@
+{
+  "name": "Nova Asset NFT #3 - MTN Pilot Property",
+  "description": "Unique digital representation of legal title and SPV documentation for the Nova Global Keys institutional RWA pilot. This NFT corresponds to the property shares (NVP-1) issued on Base Mainnet.",
+  "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80",
+  "external_url": "https://basescan.org/token/0x24d70d09bf25F090b4029E879eA847674768D085?a=3",
+  "attributes": [
+    { "trait_type": "Token ID", "value": "3" },
+    { "trait_type": "Asset Type", "value": "Real Estate" },
+    { "trait_type": "SPV Reference", "value": "MTN-SPV-PILOT-001" },
+    { "trait_type": "Jurisdiction", "value": "UK" },
+    { "trait_type": "Network", "value": "Base Mainnet" }
+  ]
+}
