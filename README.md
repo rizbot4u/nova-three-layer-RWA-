@@ -17,5 +17,7 @@ https://basescan.org/tx/0xa11dea0e70bed4c4a1b65aebe6191e1c2d7f4a2ebba16ef157d37d
 ​2. Atomic DvP settlement (0x7017224fb1fcfe285844aed13dcfe0dc50d7226f3303df2f268fa77700143ede, Block 61808944): Executes Settle Dv P on 0xB850729c96e7eC7e38bf188a6392F44602C96e4F, swapping 5,000 DKHYR and 1 NVP-1 between 0xA4eE963F...D3837af25 and 0x66e9a79a...f6E4c6767 in a single atomic receipt (Logs (3)).
 ​Because compliance is checked at execution rather than trusted from an earlier off-chain state, any whitelist revocation or freeze before settlement causes the atomic call to revert cleanly—preventing one-sided exposure.
 
-A regulated property-share token lets an administrator approve wallets, freeze a holder's tokens until a date, and create or destroy tokens. A separate settlement contract lets a trusted operator move cash and shares between a buyer and a seller in one step, recording each trade so it cannot happen twice. A fee setting exists but is never charged.
 https://app.firepan.com/audits/repo-114?scan=scan_3cdfc35e8869_1795700142
+
+A regulated property-share token lets an administrator approve wallets, freeze a holder's tokens until a date, and create or destroy tokens. A separate settlement contract lets a trusted operator move cash and shares between a buyer and a seller in one step, recording each trade so it cannot happen twice. A fee setting exists but is never charged.
+
