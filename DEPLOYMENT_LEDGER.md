@@ -1,0 +1,8 @@
+
+## NovaAssetNFT — Base Mainnet (Chain ID: 8453)
+- **Contract Address:** `0x24d70d09bf25F090b4029E879eA847674768D085`
+- **Deployer / Owner:** `0xA4eE963F223C193261d8545e4c4681ED3837af25`
+- **BaseScan Verification GUID:** `cegv3hufuzdcb4fajkaye2wxtsp64t6dai8fkdlmgfyz9qpzst`
+- **Token ID 4 Mint Tx:** `0xee2c4d38768a27606829098cb767b9bd4778d92993fab0def7597aa2b0ddd8a0` (Block `64458401`)
+- **Token ID 4 URI:** `ipfs://QmUo2WeWuT4BsXuQeXofRm2RymDLyr4wPC2orAbE1yMyU7`
+- **Metadata File:** `nova_tokenisation-core/nft_metadata_v3.json`
