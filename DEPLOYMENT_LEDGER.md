@@ -19,6 +19,6 @@
 
 ### Token #8 - Final Production Asset (Metadata Verified)
 - **Token ID:** 8
-- **Mint Tx:** `[PASTE NEW TX HASH]`
+- **Mint Tx:** `0x1b1f61288ef3a16aa0762ab4e52ae10bd42cd9a8703d9c36960e966eec61c3d8`
 - **IPFS Hash:** `ipfs://QmTHPEQ51RJ1qGsLYeGFSagrXLYpAXSgKrnwdxurq7JM5E`
 - **Audit Note:** Our reconciliation engine caught multiple metadata mismatches during the pilot phase (Token #5, #6, #7). Token #8 is the definitive production asset with 1:1 on-chain/off-chain metadata alignment.
