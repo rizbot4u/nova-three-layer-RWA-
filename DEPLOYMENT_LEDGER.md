@@ -16,3 +16,9 @@
 ### Roadmap: NovaAssetNFTV2 (Metadata Upgradability)
 - **Current State (V1):** Immutable `tokenURI`. Excellent for fixed cryptographic deeds, but cannot handle post-issuance legal/SPV updates.
 - **Target State (V2):** Introduces `updateTokenURI(tokenId, newUri)` with `onlyOwner` access control and an `AssetNFTURIUpdated` audit event. This allows the issuer to synchronize on-chain metadata with off-chain SPV changes.
+
+### Token #8 - Final Production Asset (Metadata Verified)
+- **Token ID:** 8
+- **Mint Tx:** `[PASTE NEW TX HASH]`
+- **IPFS Hash:** `ipfs://QmTHPEQ51RJ1qGsLYeGFSagrXLYpAXSgKrnwdxurq7JM5E`
+- **Audit Note:** Our reconciliation engine caught multiple metadata mismatches during the pilot phase (Token #5, #6, #7). Token #8 is the definitive production asset with 1:1 on-chain/off-chain metadata alignment.
