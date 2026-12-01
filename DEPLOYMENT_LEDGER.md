@@ -6,3 +6,9 @@
 - **Token ID 4 Mint Tx:** `0xee2c4d38768a27606829098cb767b9bd4778d92993fab0def7597aa2b0ddd8a0` (Block `64458401`)
 - **Token ID 4 URI:** `ipfs://QmUo2WeWuT4BsXuQeXofRm2RymDLyr4wPC2orAbE1yMyU7`
 - **Metadata File:** `nova_tokenisation-core/nft_metadata_v3.json`
+
+### Definitive Metadata Deployment (Token ID 6)
+- **Token ID:** 6
+- **Mint Tx:** `0x...` (Fill in the hash from the successful mint)
+- **IPFS Metadata:** `ipfs://QmbYWzccnMqLz5Mo6x4DXhYQzpq2sCFVXvvsx4s5DjZb9o`
+- **Status:** Corrected metadata for MTN Pilot Property (Token ID 4 in JSON attributes).
