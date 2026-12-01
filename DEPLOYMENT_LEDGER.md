@@ -12,3 +12,7 @@
 - **Mint Tx:** `0x...` (Fill in the hash from the successful mint)
 - **IPFS Metadata:** `ipfs://QmbYWzccnMqLz5Mo6x4DXhYQzpq2sCFVXvvsx4s5DjZb9o`
 - **Status:** Corrected metadata for MTN Pilot Property (Token ID 4 in JSON attributes).
+
+### Roadmap: NovaAssetNFTV2 (Metadata Upgradability)
+- **Current State (V1):** Immutable `tokenURI`. Excellent for fixed cryptographic deeds, but cannot handle post-issuance legal/SPV updates.
+- **Target State (V2):** Introduces `updateTokenURI(tokenId, newUri)` with `onlyOwner` access control and an `AssetNFTURIUpdated` audit event. This allows the issuer to synchronize on-chain metadata with off-chain SPV changes.
