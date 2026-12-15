@@ -1,0 +1,26 @@
+Copyright (c) 2026 Nova Global Keys. All rights reserved.
+
+This repository contains proprietary source code and documentation
+of Nova Global Keys. It is provided solely for technical review
+and integration under the terms of a separate written agreement
+between Nova Global Keys and the reviewing party.
+
+No permission is granted to:
+- redistribute this code or any derivative works,
+- use this code in production, commercial, or non-commercial settings,
+- sublicense or resell this code,
+- create derivative works for external distribution,
+
+without prior written permission from Nova Global Keys.
+
+The code may be read, evaluated, and integrated solely by parties
+who have signed a teaming agreement, NDA, or license with
+Nova Global Keys.
+
+Some contracts referenced in this repository are deployed on
+Base Mainnet (Chain ID 8453) and their bytecode is publicly
+readable via BaseScan. This license applies only to the
+repository source code and documentation, not to the on-chain
+public bytecode.
+
+For licensing inquiries: rizwan_saim@hotmail.com

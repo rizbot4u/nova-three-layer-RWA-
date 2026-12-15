@@ -84,3 +84,23 @@ A double-entry reconciliation and settlement ledger that links off-chain account
 - Anchor and settle for `15359ec0-...` pending ETH top-up.
 - All current evidence uses test wallets (Treasury `0xA4eE...`, Investor `0x66e9...`).
 - No independent audit yet.
+
+## License & IP Notice
+
+Copyright (c) 2026 Nova Global Keys. All rights reserved.
+
+This repository is **source-available for review**, not open-source. See [LICENSE](LICENSE) for details.
+
+**Public on-chain contracts** (base bytecode readable via BaseScan):
+- EvidenceAnchor: `0xE4646e013fBa05619B4E4b53a645f65270dFbaDB`
+- NovaDvPSettlementV2: `0xB850729c96e7eC7e38bf188a6392F44602C96e4F`
+- PermissionedNVP: `0x11b229E0F4a0DAee8B8Bf20BdED941b7ba4E8C4c`
+- DKHYR: `0x9991bE994829601F90328CCF9cee4D1A55ADae70`
+- NovaAssetNFT: `0x24d70d09bf25F090b4029E879eA847674768D085`
+
+**Private / trade secret** (not in this repository):
+- `.env` configuration and signing keys
+- PostgreSQL database content (investor records, KYC, PII)
+- Commercial agreements (IC DAO teaming, client NDAs)
+- Bybit broker credentials and OAuth client secrets
+- Internal test data and operational runbooks
