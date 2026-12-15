@@ -20,3 +20,14 @@ cache/
 # Reports
 reports/
 *.pdf
+
+# Catch .env in any subdirectory
+**/.env
+**/.env.*
+!**/.env.example
+
+# Database dumps and caches
+**/dump.rdb
+**/linked_wallets.json
+**/*.sqlite3
+**/*.db
