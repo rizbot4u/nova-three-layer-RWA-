@@ -17,6 +17,8 @@ Every transaction lifecycle event is linked by a single `correlation_id`.
 ### On-chain `bytes32` key
 ```python
 bytes32_key = keccak256(utf8Bytes(correlation_id))
+```
+
 Hyphens are preserved, lowercase, encoded as UTF-8.
 
 Individual checkpoint payload_hash
@@ -185,31 +187,22 @@ Open / next:
 · Backend-to-anchor canonical hash verification
 · Journal amount parity (SUM DEBIT == SUM CREDIT)
 · EU-side VPS + reconciliation worker (Marko's track)
-  EOF
-Then create `docs/README.md`:
 
-```bash
-cat << 'EOF' > docs/README.md
-# Nova Technical Handoff Package
+```
 
-This folder contains the technical specifications shared with IC DAO (Marko) for the EU Treasury Ledger and reconciliation worker integration.
+---
 
-## Documents
-
-- **`Nova_Technical_Handoff_v1.docx`** — Full technical handoff package (downloadable)
-- **`TECHNICAL_HANDOFF.md`** — Same spec, inline readable on GitHub
-
-## Live Contracts (Base Mainnet, Chain ID 8453)
-
-| Contract | Address | Status |
-| :--- | :--- | :--- |
-| EvidenceAnchor | `0xE4646e013fBa05619B4E4b53a645f65270dFbaDB` | Source verified |
-| NovaDvPSettlementV2 | `0xB850729c96e7eC7e38bf188a6392F44602C96e4F` | Source verified |
+` | Source verified |
 | DKHYR (ERC-20) | `0x9991bE994829601F90328CCF9cee4D1A55ADae70` | Active |
 | NVP-1 (ERC-20) | `0x11b229E0F4a0DAee8B8Bf20BdED941b7ba4E8C4c` | Active |
 
 ## Correlation ID derivation
+
+```
+
 bytes32_key = keccak256(utf8Bytes(correlation_id))
+
+```
 
 Example: `15359ec0-ca8d-4402-93d7-68548c8c6b90`
 
@@ -233,3 +226,30 @@ Base path: `/api/v1/treasury`
 - **EXCEPTION_HALT** → duplicate, mismatch, or missing delivery
 
 Terminal states reject further checkpoints (HTTP 409).
+```
+
+---
+
+What You Were Pasting Before (Why It Broke)
+
+You had the shell commands inside the file:
+
+```
+cat << 'EOF' > docs/TECHNICAL_HANDOFF.md
+...
+EOF
+Then create `docs/README.md`:
+cat << 'EOF' > docs/README.md
+...
+```
+
+That is why the file on GitHub had EOF and cat << 'EOF' mixed into the Markdown. The shell command (cat << 'EOF' > ...) is what writes the file locally — it should never be inside the file.
+
+The clean content above is only the Markdown. Copy that into GitHub's edit box.
+
+After you paste both files and commit, the two GitHub pages will render cleanly:
+
+· https://github.com/rizbot4u/nova-three-layer-RWA-/blob/main/docs/TECHNICAL_HANDOFF.md
+· https://github.com/rizbot4u/nova-three-layer-RWA-/blob/main/docs/README.md
+
+Then 
