@@ -230,26 +230,4 @@ Terminal states reject further checkpoints (HTTP 409).
 
 ---
 
-What You Were Pasting Before (Why It Broke)
-
-You had the shell commands inside the file:
-
-```
-cat << 'EOF' > docs/TECHNICAL_HANDOFF.md
-...
-EOF
-Then create `docs/README.md`:
-cat << 'EOF' > docs/README.md
-...
-```
-
-That is why the file on GitHub had EOF and cat << 'EOF' mixed into the Markdown. The shell command (cat << 'EOF' > ...) is what writes the file locally — it should never be inside the file.
-
-The clean content above is only the Markdown. Copy that into GitHub's edit box.
-
-After you paste both files and commit, the two GitHub pages will render cleanly:
-
-· https://github.com/rizbot4u/nova-three-layer-RWA-/blob/main/docs/TECHNICAL_HANDOFF.md
-· https://github.com/rizbot4u/nova-three-layer-RWA-/blob/main/docs/README.md
-
-Then 
+ 
